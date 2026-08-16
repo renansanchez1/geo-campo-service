@@ -1,6 +1,6 @@
 # Geolocalização de equipes de campo
 
-> Microsserviço de rastreamento de funcionários em campo, vinculado à jornada de trabalho, com painel web de acompanhamento em tempo real. *(Nome do projeto provisório — renomear conforme padrão interno.)*
+> Microsserviço de rastreamento de funcionários em campo, vinculado à jornada de trabalho, com painel web de acompanhamento em tempo real. 
 
 ## Visão geral
 
@@ -185,11 +185,6 @@ Localização de funcionário é dado pessoal. Diretrizes do projeto:
 - Geofencing e alertas (entrada/saída de áreas de atuação).
 - Exportações e integrações com outros sistemas internos.
 
-## Decisões em aberto
-
-- **Origem da batida de ponto**: nativa no app deste projeto ou integração via webhook com sistema de ponto já existente (ex.: Pontomais, Tangerino). Impacta o escopo do app e o desenho de `/v1/sessions`.
-- **Framework mobile**: React Native vs. Flutter (e aquisição da licença Transistorsoft para Android).
-- **Mapa do painel**: OpenStreetMap (gratuito) vs. Mapbox/Google Maps (pagos).
 
 ## Stack resumida
 
